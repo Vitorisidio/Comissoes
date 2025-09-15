@@ -10,6 +10,8 @@ public class Vendedor {
     double valorDaComissaoEmReais;
     int calcularComissaoDeOutroVendeodr;
 
+
+
     public void obterDados() {
 
         Scanner leitor = new Scanner(System.in);
@@ -46,7 +48,7 @@ public class Vendedor {
     }
     public void exibirResultados(){
 
-        Scanner leitor = new Scanner(System.in);
+
 
         System.out.println("** R E S U L T A D O S **");
         System.out.println("----------------------------");
@@ -55,14 +57,18 @@ public class Vendedor {
         System.out.println("PERCENTUAL DA COMISSÃO: " + percentualDaComissao + "%");
         System.out.println("VALOR DA COMISSÃO PAGA: R$" + valorDaComissaoEmReais);
         System.out.println("----------------------------");
-        System.out.println("CALCULAR COMISSÃO DE OUTRO VENDEDOR?");
-        System.out.println("DIGITE 1 PARA SIM E 0 PARA SAIR");
-        calcularComissaoDeOutroVendeodr = leitor.nextInt();
 
         calcularComissaoDeOutroVendedor();
     }
 
     public void calcularComissaoDeOutroVendedor(){
+
+        Scanner leitor = new Scanner(System.in);
+
+        System.out.println("CALCULAR COMISSÃO DE OUTRO VENDEDOR?");
+        System.out.println("DIGITE 1 PARA SIM E 0 PARA SAIR");
+
+        calcularComissaoDeOutroVendeodr = leitor.nextInt();
 
         if (calcularComissaoDeOutroVendeodr == 1) {
 
@@ -70,7 +76,7 @@ public class Vendedor {
 
         }else {
 
-            System.out.println("PROGRAMA FINALIZADO");
+            System.out.println("BYE!");
 
         }
 
